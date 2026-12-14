@@ -281,4 +281,9 @@ body.dk-game .call.res.lcd{--fc:#8E5CFF!important;--r1:#3A1460!important;--r2:#1
 .btn.primary,.btn.ok,.home .stage .acts .qpb small,.sp.on:not(.ini) .st .v,.gb.on[style*="game-todos"],.podium .p.n1 .blk{color:var(--btn-primary-text)}
 .home .stage .acts .qpb small{opacity:.75}
 
+/* accent claro: letras e ícones escuros (aba Global do chat, selo Oficial, enviar, "?" do Como jogar, etiquetas de info, ícones dentro dos botões) */
+.dkr .ctab.on[style*="game-todos"],.dkc .qt.on[style*="game-todos"],.gb.mini.on[style*="game-todos"],.dkc .help i,.tag.info,#scr-game .ptag.info{color:var(--btn-primary-text)}
+.dkr .ctab.on[style*="game-todos"] .ic,.dkc .qt.on[style*="game-todos"]>.ic,.cmsg .badge.of .ic,.btn.primary .ic,.btn.pri .ic,.btn.ok .ic,.sp.on:not(.ini) .st .ic,.podium .p.n1 .blk .ic,.tag.info .ic,#scr-game .ptag.info .ic{filter:brightness(0);opacity:.85}
+.composer .send svg,.btn.primary svg,.btn.pri svg,.btn.ok svg{fill:var(--btn-primary-text)}
+
 .dkh .brand img.wm{width:auto;height:30px}

@@ -265,3 +265,6 @@ a{color:inherit;text-decoration:none}
   .db{padding:8px 24px 32px}
   .bmini,.note,.info,.code{background:var(--bg-default)}
 }
+
+/* accent claro: texto escuro no valor escolhido */
+.amts button.on{color:var(--btn-primary-text)}
